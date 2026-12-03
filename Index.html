@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Website Sekolah</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #071c16;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* NAVBAR */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0,0,0,0.5);
+    backdrop-filter: blur(10px);
+    z-index: 100;
+}
+
+nav h2 {
+    color: #4cff9b;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #4cff9b;
+}
+
+/* HERO */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 100px 20px;
+    background:
+    radial-gradient(circle at top, #176b45, transparent 60%),
+    linear-gradient(135deg, #071c16, #123e2d);
+}
+
+.hero h1 {
+    font-size: clamp(35px, 7vw, 65px);
+    animation: muncul 1.5s ease;
+}
+
+.hero h1 span {
+    color: #4cff9b;
+}
+
+.hero p {
+    margin-top: 20px;
+    font-size: 18px;
+    animation: muncul 2s ease;
+}
+
+.tombol {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 30px;
+    background: #4cff9b;
+    color: #071c16;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.4s;
+}
+
+.tombol:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px #4cff9b;
+}
+
+/* KARTU */
+section {
+    padding: 100px 8%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 35px;
+    margin-bottom: 35px;
+    color: #4cff9b;
+}
+
+.kartu-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.kartu {
+    background: #123e2d;
+    padding: 35px;
+    width: 280px;
+    border-radius: 20px;
+    transition: 0.5s;
+    animation: melayang 3s infinite ease-in-out;
+}
+
+.kartu:nth-child(2) {
+    animation-delay: 0.5s;
+}
+
+.kartu:nth-child(3) {
+    animation-delay: 1s;
+}
+
+.kartu:hover {
+    transform: translateY(-15px);
+    background: #176b45;
+}
+
+.kartu h3 {
+    color: #4cff9b;
+    margin-bottom: 15px;
+}
+
+footer {
+    background: #030e0a;
+    text-align: center;
+    padding: 25px;
+    color: #aaa;
+}
+
+/* ANIMASI */
+@keyframes muncul {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes melayang {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* HP */
+@media(max-width: 600px) {
+    nav {
+        padding: 15px;
+    }
+
+    nav a {
+        margin-left: 8px;
+        font-size: 12px;
+    }
+
+    .kartu {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>MY SCHOOL</h2>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#profil">Profil</a>
+        <a href="#kontak">Kontak</a>
+    </div>
+</nav>
+
+<div class="hero" id="home">
+    <div>
+        <h1>WELCOME TO <span>MY WEBSITE</span></h1>
+        <p>Website sekolah dengan desain modern dan animasi menarik.</p>
+        <a href="#profil" class="tombol">Jelajahi Website</a>
+    </div>
+</div>
+
+<section id="profil">
+    <h2>Tentang Kami</h2>
+
+    <div class="kartu-container">
+
+        <div class="kartu">
+            <h3>📚 Pendidikan</h3>
+            <p>Menciptakan generasi yang cerdas dan berprestasi.</p>
+        </div>
+
+        <div class="kartu">
+            <h3>🏫 Sekolah</h3>
+            <p>Tempat belajar, berkembang, dan meraih cita-cita.</p>
+        </div>
+
+        <div class="kartu">
+            <h3>🌟 Prestasi</h3>
+            <p>Mengembangkan potensi dan kreativitas siswa.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="kontak">
+    <h2>Hubungi Kami</h2>
+    <p>Terima kasih telah mengunjungi website kami!</p>
+    <a href="#home" class="tombol">Kembali ke Atas</a>
+</section>
+
+<footer>
+    <p>© 2026 My School Website | Dibuat dengan HTML & CSS</p>
+</footer>
+
+</body>
+</html>
